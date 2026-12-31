@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Building+AI-powered+developer+tools+%40+Puku+AI;Full-stack+%E2%86%92+backend+%E2%86%92+distributed+systems;Ship+it+in+Docker.+Run+it+on+Kubernetes." alt="What I do" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://samiis-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/yepsami)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abrahmansw@gmail.com)
 
